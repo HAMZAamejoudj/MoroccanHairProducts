@@ -1,0 +1,832 @@
+{
+ "pages": 165,
+ "links": 201,
+ "errors": [],
+ "words": [
+  {
+   "path": "/en",
+   "words": 1509,
+   "target": 1500
+  },
+  {
+   "path": "/fr",
+   "words": 1237,
+   "target": 1500
+  },
+  {
+   "path": "/es",
+   "words": 1170,
+   "target": 1500
+  },
+  {
+   "path": "/ar",
+   "words": 947,
+   "target": 1500
+  },
+  {
+   "path": "/en/products",
+   "words": 816,
+   "target": 1000
+  },
+  {
+   "path": "/fr/produits",
+   "words": 689,
+   "target": 1000
+  },
+  {
+   "path": "/es/productos",
+   "words": 685,
+   "target": 1000
+  },
+  {
+   "path": "/ar/products",
+   "words": 577,
+   "target": 1000
+  },
+  {
+   "path": "/en/benefits",
+   "words": 1376,
+   "target": 2500
+  },
+  {
+   "path": "/en/solutions",
+   "words": 673,
+   "target": 0
+  },
+  {
+   "path": "/en/blog",
+   "words": 240,
+   "target": 0
+  },
+  {
+   "path": "/en/private-label",
+   "words": 1161,
+   "target": 2500
+  },
+  {
+   "path": "/fr/marque-privee",
+   "words": 469,
+   "target": 2500
+  },
+  {
+   "path": "/es/marca-blanca",
+   "words": 434,
+   "target": 2500
+  },
+  {
+   "path": "/ar/private-label",
+   "words": 347,
+   "target": 2500
+  },
+  {
+   "path": "/en/wholesale",
+   "words": 956,
+   "target": 2000
+  },
+  {
+   "path": "/fr/vente-en-gros",
+   "words": 433,
+   "target": 2000
+  },
+  {
+   "path": "/es/por-mayor",
+   "words": 410,
+   "target": 2000
+  },
+  {
+   "path": "/ar/wholesale",
+   "words": 349,
+   "target": 2000
+  },
+  {
+   "path": "/en/quality",
+   "words": 670,
+   "target": 1500
+  },
+  {
+   "path": "/fr/qualite",
+   "words": 230,
+   "target": 1500
+  },
+  {
+   "path": "/es/calidad",
+   "words": 210,
+   "target": 1500
+  },
+  {
+   "path": "/ar/quality",
+   "words": 171,
+   "target": 1500
+  },
+  {
+   "path": "/en/about",
+   "words": 299,
+   "target": 1000
+  },
+  {
+   "path": "/fr/a-propos",
+   "words": 140,
+   "target": 1000
+  },
+  {
+   "path": "/es/nosotros",
+   "words": 128,
+   "target": 1000
+  },
+  {
+   "path": "/ar/about",
+   "words": 103,
+   "target": 1000
+  },
+  {
+   "path": "/en/faq",
+   "words": 269,
+   "target": 0
+  },
+  {
+   "path": "/fr/questions-frequentes",
+   "words": 138,
+   "target": 0
+  },
+  {
+   "path": "/es/preguntas-frecuentes",
+   "words": 133,
+   "target": 0
+  },
+  {
+   "path": "/ar/faq",
+   "words": 106,
+   "target": 0
+  },
+  {
+   "path": "/en/contact",
+   "words": 101,
+   "target": 0
+  },
+  {
+   "path": "/fr/contact",
+   "words": 99,
+   "target": 0
+  },
+  {
+   "path": "/es/contacto",
+   "words": 94,
+   "target": 0
+  },
+  {
+   "path": "/ar/contact",
+   "words": 76,
+   "target": 0
+  },
+  {
+   "path": "/en/privacy-policy",
+   "words": 209,
+   "target": 0
+  },
+  {
+   "path": "/fr/politique-de-confidentialite",
+   "words": 172,
+   "target": 0
+  },
+  {
+   "path": "/es/politica-de-privacidad",
+   "words": 161,
+   "target": 0
+  },
+  {
+   "path": "/ar/privacy-policy",
+   "words": 126,
+   "target": 0
+  },
+  {
+   "path": "/en/terms",
+   "words": 180,
+   "target": 0
+  },
+  {
+   "path": "/fr/conditions-generales",
+   "words": 142,
+   "target": 0
+  },
+  {
+   "path": "/es/terminos",
+   "words": 136,
+   "target": 0
+  },
+  {
+   "path": "/ar/terms",
+   "words": 102,
+   "target": 0
+  },
+  {
+   "path": "/en/products/rosemary-shampoo",
+   "words": 1480,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/shampooing-au-romarin",
+   "words": 374,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/champu-de-romero",
+   "words": 365,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/rosemary-shampoo",
+   "words": 279,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/orange-blossom-conditioner",
+   "words": 1303,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/apres-shampooing-fleur-d-oranger",
+   "words": 339,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/acondicionador-de-azahar",
+   "words": 340,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/orange-blossom-conditioner",
+   "words": 269,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/shea-butter-honey-hair-mask",
+   "words": 1256,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/masque-capillaire-karite-miel",
+   "words": 343,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/mascarilla-capilar-karite-miel",
+   "words": 343,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/shea-butter-honey-hair-mask",
+   "words": 259,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-red-clay-hair-scalp-mask",
+   "words": 1239,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/masque-argile-rouge-cheveux-cuir-chevelu",
+   "words": 360,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/mascarilla-arcilla-roja-cabello-cuero-cabelludo",
+   "words": 359,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-red-clay-hair-scalp-mask",
+   "words": 276,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/castor-oil-hair-serum",
+   "words": 1271,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/serum-capillaire-huile-de-ricin",
+   "words": 376,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/serum-capilar-aceite-de-ricino",
+   "words": 372,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/castor-oil-hair-serum",
+   "words": 297,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-argan-hair-oil-elixir",
+   "words": 1193,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/elixir-capillaire-huile-d-argan",
+   "words": 363,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/elixir-capilar-aceite-de-argan",
+   "words": 364,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-argan-hair-oil-elixir",
+   "words": 299,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-hair-spray",
+   "words": 897,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/spray-capillaire-marocain",
+   "words": 345,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/spray-capilar-marroqui",
+   "words": 342,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-hair-spray",
+   "words": 275,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-argan-oil",
+   "words": 1150,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-d-argan-marocaine",
+   "words": 351,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-argan-marroqui",
+   "words": 360,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-argan-oil",
+   "words": 281,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/black-seed-oil",
+   "words": 1011,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-de-nigelle",
+   "words": 351,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-comino-negro",
+   "words": 347,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/black-seed-oil",
+   "words": 266,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/castor-oil",
+   "words": 1013,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-de-ricin",
+   "words": 358,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-ricino",
+   "words": 342,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/castor-oil",
+   "words": 273,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/jojoba-oil",
+   "words": 979,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-de-jojoba",
+   "words": 346,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-jojoba",
+   "words": 350,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/jojoba-oil",
+   "words": 278,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/rosemary-essential-oil",
+   "words": 1044,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-essentielle-de-romarin",
+   "words": 354,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-esencial-de-romero",
+   "words": 346,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/rosemary-essential-oil",
+   "words": 284,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/onion-oil",
+   "words": 963,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-d-oignon",
+   "words": 352,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-cebolla",
+   "words": 354,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/onion-oil",
+   "words": 279,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/coconut-oil",
+   "words": 984,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/huile-de-coco",
+   "words": 357,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/aceite-de-coco",
+   "words": 357,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/coconut-oil",
+   "words": 278,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-sidr-powder",
+   "words": 1036,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/poudre-de-sidr-marocaine",
+   "words": 343,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/polvo-de-sidr-marroqui",
+   "words": 336,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-sidr-powder",
+   "words": 262,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/moroccan-ghassoul-clay",
+   "words": 999,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/argile-ghassoul-marocaine",
+   "words": 350,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/arcilla-ghassoul-marroqui",
+   "words": 344,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/moroccan-ghassoul-clay",
+   "words": 272,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/natural-henna-powder",
+   "words": 1084,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/poudre-de-henne-naturel",
+   "words": 361,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/polvo-de-henna-natural",
+   "words": 344,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/natural-henna-powder",
+   "words": 285,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/indigo-powder",
+   "words": 983,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/poudre-d-indigo",
+   "words": 383,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/polvo-de-indigo",
+   "words": 369,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/indigo-powder",
+   "words": 305,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/neutral-henna-cassia-powder",
+   "words": 928,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/henne-neutre-poudre-de-cassia",
+   "words": 353,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/henna-neutra-polvo-de-cassia",
+   "words": 345,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/neutral-henna-cassia-powder",
+   "words": 281,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/sidr-hydrosol",
+   "words": 1028,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/hydrolat-de-sidr",
+   "words": 338,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/hidrolato-de-sidr",
+   "words": 329,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/sidr-hydrosol",
+   "words": 263,
+   "target": 1800
+  },
+  {
+   "path": "/en/products/peppermint-hydrosol",
+   "words": 963,
+   "target": 1800
+  },
+  {
+   "path": "/fr/produits/hydrolat-de-menthe-poivree",
+   "words": 325,
+   "target": 1800
+  },
+  {
+   "path": "/es/productos/hidrolato-de-menta-piperita",
+   "words": 314,
+   "target": 1800
+  },
+  {
+   "path": "/ar/products/peppermint-hydrosol",
+   "words": 252,
+   "target": 1800
+  },
+  {
+   "path": "/en/collections/hair-shampoos",
+   "words": 200,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/shampooings",
+   "words": 100,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/champus",
+   "words": 93,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-shampoos",
+   "words": 79,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-conditioners",
+   "words": 180,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/apres-shampooings",
+   "words": 84,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/acondicionadores",
+   "words": 79,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-conditioners",
+   "words": 59,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-masks",
+   "words": 205,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/masques-capillaires",
+   "words": 118,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/mascarillas-capilares",
+   "words": 118,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-masks",
+   "words": 93,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-serums",
+   "words": 233,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/serums-capillaires",
+   "words": 115,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/serums-capilares",
+   "words": 119,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-serums",
+   "words": 95,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-sprays",
+   "words": 187,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/sprays-capillaires",
+   "words": 95,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/sprays-capilares",
+   "words": 81,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-sprays",
+   "words": 77,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-oils",
+   "words": 361,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/huiles-capillaires",
+   "words": 249,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/aceites-capilares",
+   "words": 250,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-oils",
+   "words": 200,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/botanical-hair-powders",
+   "words": 277,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/poudres-vegetales",
+   "words": 185,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/polvos-vegetales",
+   "words": 178,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/botanical-hair-powders",
+   "words": 149,
+   "target": 900
+  },
+  {
+   "path": "/en/collections/hair-hydrosols",
+   "words": 200,
+   "target": 900
+  },
+  {
+   "path": "/fr/collections/hydrolats-capillaires",
+   "words": 109,
+   "target": 900
+  },
+  {
+   "path": "/es/colecciones/hidrolatos-capilares",
+   "words": 106,
+   "target": 900
+  },
+  {
+   "path": "/ar/collections/hair-hydrosols",
+   "words": 89,
+   "target": 900
+  },
+  {
+   "path": "/en/blog/argan-oil-for-hair-composition",
+   "words": 705,
+   "target": 1800
+  },
+  {
+   "path": "/en/blog/henna-and-indigo-hair-colouring",
+   "words": 690,
+   "target": 1800
+  },
+  {
+   "path": "/en/blog/moroccan-ghassoul-for-hair",
+   "words": 602,
+   "target": 1800
+  },
+  {
+   "path": "/en/blog/hair-mask-vs-conditioner",
+   "words": 549,
+   "target": 1800
+  },
+  {
+   "path": "/en/blog/reading-hair-care-inci-lists",
+   "words": 590,
+   "target": 1800
+  },
+  {
+   "path": "/en/blog/choosing-hair-oils-argan-jojoba-castor",
+   "words": 664,
+   "target": 1800
+  }
+ ]
+}

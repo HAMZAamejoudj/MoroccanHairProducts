@@ -1,0 +1,162 @@
+[
+ [
+  "No sideways scroll at 390px (165 pages)",
+  true,
+  "[]"
+ ],
+ [
+  "All images load on first visit at 390px",
+  true,
+  "[]"
+ ],
+ [
+  "No sideways scroll at 820px (28 pages)",
+  true,
+  "[]"
+ ],
+ [
+  "All images load on first visit at 820px",
+  true,
+  "[]"
+ ],
+ [
+  "No sideways scroll at 1440px (28 pages)",
+  true,
+  "[]"
+ ],
+ [
+  "All images load on first visit at 1440px",
+  true,
+  "[]"
+ ],
+ [
+  "Catalog lists 21 products",
+  true,
+  "21"
+ ],
+ [
+  "Search by Latin name",
+  true,
+  "3"
+ ],
+ [
+  "Type filter",
+  true,
+  "5"
+ ],
+ [
+  "Routine filter",
+  true,
+  "2"
+ ],
+ [
+  "Empty search message",
+  true,
+  ""
+ ],
+ [
+  "Comparison shows 3 products",
+  true,
+  ""
+ ],
+ [
+  "Fourth comparison blocked",
+  true,
+  ""
+ ],
+ [
+  "Add to quote confirms",
+  true,
+  ""
+ ],
+ [
+  "List kept across pages and languages",
+  true,
+  ""
+ ],
+ [
+  "Required fields enforced",
+  true,
+  ""
+ ],
+ [
+  "No mail server: form says NOT sent",
+  true,
+  ""
+ ],
+ [
+  "Fallback links offered",
+  true,
+  ""
+ ],
+ [
+  "List kept after failure",
+  true,
+  ""
+ ],
+ [
+  "Language switch keeps the page; Arabic is RTL",
+  true,
+  ""
+ ],
+ [
+  "Language switch translates product address",
+  true,
+  ""
+ ],
+ [
+  "Gallery changes photo",
+  true,
+  ""
+ ],
+ [
+  "Mobile menu opens, navigates and closes",
+  true,
+  ""
+ ],
+ [
+  "Escape closes mobile menu",
+  true,
+  ""
+ ],
+ [
+  "Quote form: success only after mail accepted",
+  true,
+  ""
+ ],
+ [
+  "List cleared after real delivery",
+  true,
+  ""
+ ],
+ [
+  "Contact form delivers",
+  true,
+  ""
+ ],
+ [
+  "API refuses bad input (400)",
+  true,
+  "400"
+ ],
+ [
+  "API refuses bad input (422)",
+  true,
+  "422"
+ ],
+ [
+  "Untranslated page is 404, not English",
+  true,
+  "404"
+ ],
+ [
+  "Unknown page is 404",
+  true,
+  ""
+ ],
+ [
+  "Browser console clean",
+  true,
+  "[]"
+ ]
+]
